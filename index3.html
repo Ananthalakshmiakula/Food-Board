@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FoodieBoard</title>
+</head>
+<body bgcolor="#FFF7ED">
+
+<center>
+    <h1>🍴 FoodieBoard</h1>
+    <p>Discover food you love</p>
+</center>
+
+<hr>
+
+<h3>Select a Category</h3>
+
+<button onclick="showVeg()">🥗 Veg</button>
+<button onclick="showNonVeg()">🍗 Non-Veg</button>
+<button onclick="showDessert()">🍰 Desserts</button>
+
+<hr>
+
+<h3>Food Items</h3>
+<div id="foodList">
+    <p>Click a category to view items</p>
+</div>
+
+<script>
+function showVeg() {
+    document.getElementById("foodList").innerHTML =
+    "<ul><li>Veg Biryani</li><li>Paneer Butter Masala</li><li>Gobi Manchurian</li></ul>";
+}
+
+function showNonVeg() {
+    document.getElementById("foodList").innerHTML =
+    "<ul><li>Chicken Biryani</li><li>Grilled Chicken</li><li>Mutton Curry</li></ul>";
+}
+
+function showDessert() {
+    document.getElementById("foodList").innerHTML =
+    "<ul><li>Gulab Jamun</li><li>Ice Cream</li><li>Brownie</li></ul>";
+}
+</script>
+
+<hr>
+
+<center>
+    <p>✨ Built with HTML | Deployed on Vercel</p>
+</center>
+
+</body>
+</html>
